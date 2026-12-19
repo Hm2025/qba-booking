@@ -4,6 +4,13 @@ A lightweight WordPress booking plugin with a **live availability check**, a **c
 
 Suited to hotels, guesthouses, apartments, studios or any business that books limited units by date.
 
+## Screenshots
+
+![Booking success](screenshots/booking-success.png)
+![Fully booked](screenshots/fully-booked.png)
+![Admin bookings](screenshots/admin-bookings.png)
+![Settings](screenshots/settings.png)
+
 ## Features
 
 - `[qba_booking_form]` shortcode with room, dates, guests and contact details
