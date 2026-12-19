@@ -1,0 +1,25 @@
+.qba-form { max-width: 640px; margin: 0 auto; font-family: inherit; }
+.qba-row { margin-bottom: 14px; display: flex; flex-direction: column; }
+.qba-row label { font-weight: 600; margin-bottom: 4px; font-size: 14px; }
+.qba-row input, .qba-row select, .qba-row textarea {
+	padding: 10px 12px; border: 1px solid #cfd3d8; border-radius: 6px;
+	font-size: 15px; width: 100%; box-sizing: border-box; background: #fff;
+}
+.qba-row input:focus, .qba-row select:focus, .qba-row textarea:focus {
+	outline: 2px solid #2a766c; outline-offset: 1px; border-color: #2a766c;
+}
+.qba-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.qba-grid-2 { grid-template-columns: repeat(2, 1fr); }
+.qba-availability, .qba-message { min-height: 22px; margin: 0 0 14px; font-size: 14px; font-weight: 600; }
+.qba-ok { color: #1a7f4b; }
+.qba-bad { color: #b3261e; }
+.qba-btn {
+	background: #2a766c; color: #fff; border: 0; border-radius: 6px;
+	padding: 12px 22px; font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.qba-btn:hover { background: #20625a; }
+.qba-btn:disabled { opacity: .6; cursor: not-allowed; }
+.qba-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+@media (max-width: 600px) {
+	.qba-grid, .qba-grid-2 { grid-template-columns: 1fr; }
+}
